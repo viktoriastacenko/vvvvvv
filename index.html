@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Валентинка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="valentine-app">
+        <!-- Точки навигации -->
+        <div class="nav-dots">
+            <button class="dot active" data-page="1"></button>
+            <button class="dot" data-page="2"></button>
+            <button class="dot" data-page="3"></button>
+            <button class="dot" data-page="4"></button>
+            <button class="dot" data-page="5"></button>
+            <button class="dot" data-page="6"></button>
+        </div>
+
+        <!-- Страница 1: Валентинка -->
+        <div class="page active" id="page1">
+            <div class="card-container">
+                <div class="valentine-card" id="valentineCard">
+                    <div class="card-front">
+                        <div class="heart">❤️</div>
+                        <h1>С любовью</h1>
+                        <p>Для моего самого лучшего мужчины</p>
+                        <div class="ribbon">Люблю тебя</div>
+                    </div>
+
+                    <div class="card-back">
+                        <h1>Моей любви</h1>
+                        <p>Ты - лучик света в моей жизни,</p>
+                        <p>Моя звездочка, которая светит мне весь путь.</p>
+                        <p>С каждым днём моя любовь к тебе,</p>
+                        <p>Становится всё сильнее.</p>
+                        <div class="signature">
+                            - Твоя навсегда ❤️
+                        </div>
+                    </div>
+                </div>
+
+                <button class="flip-button" id="flipButton">
+                    <span class="flip-icon">❤️</span>
+                    <span class="flip-text">Перевернуть</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Страница 2: Воспоминания -->
+        <div class="page" id="page2">
+            <div class="page-content">
+                <div class="page-header">
+                    <h1>Наши воспоминания</h1>
+                    <div class="heart-icon">❤️</div>
+                </div>
+
+                <div class="memories-grid">
+                    <div class="memory-card" data-img="images/5217480173756814098.jpg" data-caption="Первая встреча">
+                        <div class="memory-icon">🌅</div>
+                        <h3>Первая встреча</h3>
+                        <p>Тот первый день, когда наши пути пересеклись.</p>
+                    </div>
+
+                    <div class="memory-card" data-img="images/3d5f3f84-dadb-45da-b4c8-4b5f64c3a852.jfif" data-caption="Первое свидание">
+                        <div class="memory-icon">🎬</div>
+                        <h3>Первое свидание</h3>
+                        <p>Наша первая встреча в парке, которая осталась в сердце надолго.</p>
+                    </div>
+
+                    <div class="memory-card" data-img="images/fbfd13f2-cda9-4931-a568-8948c7a2b0f4.jfif" data-caption="Первое путешествие">
+                        <div class="memory-icon">🏖️</div>
+                        <h3>Первое путешествие</h3>
+                        <p>Наша первая поездка в деревню, которая была лучшей.</p>
+                    </div>
+
+                    <div class="memory-card" data-img="images/b571e642-5585-4226-93bd-fee16b3b8784.jfif" data-caption="Самый лучший подарок">
+                        <div class="memory-icon">🎁</div>
+                        <h3>Самый лучший подарок</h3>
+                        <p>Ты подарил мне самое ценное - свою любовь.</p>
+                    </div>
+                </div>
+            </div>
+        </div> 
+
+        <!-- Страница 3: Письмо -->
+        <div class="page" id="page3">
+            <div class="page-content letter-page">
+                <div class="page-header">
+                    <h1>Моё письмо тебе</h1>
+                    <button class="envelope-btn" id="envelopeBtn">
+                        <div class="envelope">
+                            <div class="envelope-flap"></div>
+                            <div class="envelope-body"></div>
+                            <div class="envelope-seal">💌</div>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="letter-container" id="letterContainer">
+                    <div class="letter-content">
+                        <div class="letter-date">10 февраля 2026</div>
+                        <p class="letter-greeting">Я долго думала, что написать в этом письме. Просто ты и так знаешь все мои чувства, да и я много всего уже писала.</p>
+                        <p>Самое главное что я хочу сказать, то как сильно я тебя люблю. Я благодарна тебе за всё, что ты для меня делаешь и хочу прожить с тобой всю жизнь. Не описать словами то, насколько я дорожу тобой и тем, что между нами. Мне кажется, за последнее время мы стали ещё ближе и теперь мы связаны как никогда. Пусть эта связь крепнет с каждым днём и годом всё больше.</p>
+                        <p class="letter-signature">                                                                                  
+                            С любовью,<br>
+                            Твоя навсегда ❤️
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Страница 4: Признание -->
+        <div class="page" id="page4">
+            <div class="page-content confession-page">
+                <div class="page-header">
+                    <h1>Я люблю тебя</h1>
+                    <div class="heart-icon">❤️</div>
+                </div>
+
+                <div class="confession-text">
+                    <p>Я люблю тебя за то, как ты смотришь на меня.</p>
+                    <p>Я люблю тебя за то, как ты улыбаешься.</p>
+                    <p>Я люблю тебя за твою доброту и нежность.</p>
+                    <p>Я люблю тебя за твою силу и смелость.</p>
+                    <p>Я люблю тебя за каждый твой недостаток и твои тараканчики.</p>
+                    <p>Я люблю тебя за каждую твою победу и в Dota тоже.</p>
+                    <p>Я люблю тебя просто так без причины.</p>
+                    <p>Я люблю тебя за то, что ты - это ты.</p>
+                </div>
+                
+                <div class="big-heart">❤️</div>
+                
+                <div class="final-message">
+                    <p>Будь со мной всегда.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Страница 5: Скрытые фотографии (НОВАЯ!) -->
+        <div class="page" id="page5">
+            <div class="page-content secret-page">
+                <div class="page-header">
+                    <h1>Оказывается вот что ещё было...</h1>
+                    <div class="heart-icon">🤫</div>
+                </div>
+                
+                <div class="secret-message">
+                    <p>Кажется, я что-то скрывала от тебя...</p>
+                    <p>Нажми на эти загадочные квадратики, чтобы узнать правду! 👀</p>
+                </div>
+                
+                <div class="secret-photos-grid">
+                    <div class="secret-photo" data-img="images/5219725874716939561.jpg" data-caption="Чек пук">
+                        <div class="photo-cover">
+                            <div class="lock-icon">🔒</div>
+                            <div class="photo-hint">Нажми, чтобы открыть</div>
+                        </div>
+                    </div>
+                    
+                    <div class="secret-photo" data-img="images/5219725874716939558.jpg" data-caption="Ты был в прошмандовках Таганрога">
+                        <div class="photo-cover">
+                            <div class="lock-icon">🔒</div>
+                            <div class="photo-hint">Нажми, чтобы открыть</div>
+                        </div>
+                    </div>
+                    
+                    <div class="secret-photo" data-img="images/5219725874716939559.jpg" data-caption="АВАЗАХВЗПХВЗАХЗВАХЗВ">
+                        <div class="photo-cover">
+                            <div class="lock-icon">🔒</div>
+                            <div class="photo-hint">Нажми, чтобы открыть</div>
+                        </div>
+                    </div>
+                    
+                    <div class="secret-photo" data-img="images/5219725874716939562.jpg" data-caption="Ты знал, что мы женаты уже почти 6 лет????">
+                        <div class="photo-cover">
+                            <div class="lock-icon">🔒</div>
+                            <div class="photo-hint">Нажми, чтобы открыть</div>
+                        </div>
+                    </div>
+
+                    <div class="secret-photo" data-img="images/5221977674530624230.jpg" data-caption="Чмаффки лаффки">
+                        <div class="photo-cover">
+                            <div class="lock-icon">🔒</div>
+                            <div class="photo-hint">Нажми, чтобы открыть</div>
+                        </div>
+                    </div>
+
+                    <div class="secret-photo" data-img="images/5235915234244406128.jpg" data-caption="Проиграл каточку">
+                        <div class="photo-cover">
+                            <div class="lock-icon">🔒</div>
+                            <div class="photo-hint">Нажми, чтобы открыть</div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- Страница 6: Как мы менялись -->
+         <div class="page" id="page6">
+            <div class="page-content timeline-page">
+                <div class="page-header">
+                    <h1>Как мы менялись</h1>
+                    <div class="heart-icon">⏳</div>
+                </div>
+
+                <div class="timeline-message">
+                    <p>На протяжении этих лет...</p>
+                </div>
+
+                <div class="timeline-grid">
+                    <div class="timeline-photo" data-img="images/3d5f3f84-dadb-45da-b4c8-4b5f64c3a852.jfif" data-capture="Наше начало">
+                        <img src="images/3d5f3f84-dadb-45da-b4c8-4b5f64c3a852.jfif" alt="Фото 1" class="timeline-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'no-photo\'>Нет фото</div>'">
+                        <div class="timeline-caption">Наше начало</div>
+                        <div class="timeline-year">2018</div>
+                    </div>
+
+                    <div class="timeline-photo" data-img="images/2019.jpg" data-capture="Первый год">
+                        <img src="images/2019.jpg" alt="Фото 2" class="timeline-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'no-photo\'>Нет фото</div>'">
+                        <div class="timeline-caption">Первый год</div>
+                        <div class="timeline-year">2019</div>
+                    </div>
+
+                    <div class="timeline-photo" data-img="images/2020.jpg" data-capture="Второй год">
+                        <img src="images/2020.jpg" alt="Фото 3" class="timeline-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'no-photo\'>Нет фото</div>'">
+                        <div class="timeline-caption">Второй год</div>
+                        <div class="timeline-year">2020</div>
+                    </div>
+
+                    <div class="timeline-photo" data-img="images/2021.jpg" data-capture="Третий год">
+                        <img src="images/2021.jpg" alt="Фото 4" class="timeline-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'no-photo\'>Нет фото</div>'">
+                        <div class="timeline-caption">Третий год</div>
+                        <div class="timeline-year">2021</div>
+                    </div>
+
+                    <div class="timeline-photo" data-img="images/2022.jpg" data-capture="Четвертый год">
+                        <img src="images/2022.jpg" alt="Фото 5" class="timeline-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'no-photo\'>Нет фото</div>'">
+                        <div class="timeline-caption">Четвёртый год</div>
+                        <div class="timeline-year">2022</div>
+                    </div>
+
+                    <div class="timeline-photo" data-img="images/2023.jpg" data-capture="Пятый год">
+                        <img src="images/2023.jpg" alt="Фото 6" class="timeline-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'no-photo\'>Нет фото</div>'">
+                        <div class="timeline-caption">Пятый год</div>
+                        <div class="timeline-year">2023</div>
+                    </div>
+
+                    <div class="timeline-photo" data-img="images/2024.jpg" data-capture="Шестой год">
+                        <img src="images/2024.jpg" alt="Фото 7" class="timeline-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'no-photo\'>Нет фото</div>'">
+                        <div class="timeline-caption">Шестой год</div>
+                        <div class="timeline-year">2024</div>
+                    </div>
+
+                    <div class="timeline-photo" data-img="images/2025.jpg" data-capture="Седьмой год">
+                        <img src="images/2025.jpg" alt="Фото 8" class="timeline-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'no-photo\'>Нет фото</div>'">
+                        <div class="timeline-caption">Седьмой год</div>
+                        <div class="timeline-year">2025</div>
+                    </div>
+
+                    <div class="timeline-photo" data-img="images/fbfd13f2-cda9-4931-a568-8948c7a2b0f4.jfif" data-capture="Восьмой год">
+                        <img src="images/fbfd13f2-cda9-4931-a568-8948c7a2b0f4.jfif" alt="Фото 9" class="timeline-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'no-photo\'>Нет фото</div>'">
+                        <div class="timeline-caption">А вот и сейчас...</div>
+                        <div class="timeline-year">2026</div>
+                    </div>
+                </div>
+            </div>
+         </div>
+
+        <!-- Кнопки навигации -->
+        <div class="nav-buttons">
+            <button class="nav-btn prev" id="prevBtn" disabled>
+                <span class="arrow">←</span> Назад
+            </button>
+            <button class="nav-btn next" id="nextBtn">
+                Вперёд <span class="arrow">→</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Модальное окно для фотографий -->
+    <div class="modal" id="photoModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img src="" alt="Фотография" class="modal-img">
+            <div class="modal-caption"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
